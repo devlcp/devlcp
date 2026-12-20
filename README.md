@@ -54,24 +54,6 @@ I'm a fullstack engineer who treats AI as **leverage, not a shortcut**. I archit
 
 ---
 
-## 🚀 Featured Projects
-
-<!-- TODO: Reemplaza con 3–4 repos reales. Fórmula ganadora:
-     Nombre → qué problema resuelve → métrica/resultado concreto. -->
-
-### ⚠️ [Project Name](https://github.com/devlcp/)
-> One-line problem statement. **Result:** e.g. `-40% latency`, `2x faster deploys`, `$X/mo saved`.
-
-### ⚠️ [Project Name](https://github.com/devlcp/)
-> One-line problem statement. **Result:** e.g. handled `N req/s` with `p99 < Xms`.
-
-### ⚠️ [Project Name](https://github.com/devlcp/)
-> One-line problem statement. **Result:** e.g. automated `N` hours/month of manual work.
-
-> 💡 Tip: fija (pin) estos repos en tu perfil y escribe un `README` corto en cada uno con la misma fórmula: *problema → solución → métrica*.
-
----
-
 ## 🌱 Currently
 
 - Deepening **Go** for concurrent, high-throughput backends.
